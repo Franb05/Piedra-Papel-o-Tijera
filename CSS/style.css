@@ -1,0 +1,119 @@
+/* Estilos generales */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  font-family: Arial, sans-serif;
+  background-color: #1e293b;
+  color: #f8fafc;
+  text-align: center;
+}
+
+/* Título */
+body::before {
+  content: "PIEDRA, PAPEL O TIJERA";
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+/* Contenedor de botones */
+.botones {
+  width: 100%;
+  max-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Botones */
+button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Resultado */
+#resultado {
+  min-height: 40px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+/* Marcador */
+#marcador {
+  width: 100%;
+  max-width: 350px;
+  padding: 18px;
+  border-radius: 10px;
+  background-color: #334155;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* Ganador */
+#ganador {
+  min-height: 35px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #4ade80;
+}
+
+/* Adaptación para escritorio */
+@media (min-width: 768px) {
+  body {
+    gap: 35px;
+  }
+
+  body::before {
+    font-size: 2.5rem;
+  }
+
+  .botones {
+    max-width: 750px;
+    flex-direction: row;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  button {
+    width: 200px;
+    padding: 25px;
+    font-size: 1.3rem;
+  }
+
+  #resultado {
+    font-size: 2rem;
+  }
+
+  #marcador {
+    max-width: 450px;
+    padding: 25px;
+    font-size: 1.3rem;
+  }
+
+  #ganador {
+    font-size: 1.6rem;
+  }
+}
